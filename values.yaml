@@ -1,5 +1,5 @@
 deployment:
-  imageRepo: raidi/catalogue
+  imageRepo: raidi/catalogue:1.0.0
   imageVersion: v1
 service:
   servicePort: 8080 # default value
